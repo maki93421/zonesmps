@@ -32,6 +32,7 @@ from discord.ext import commands
 
 # ------------------------------------------------------------------ CONFIG ---
 TOKEN = os.getenv("DISCORD_TOKEN", "PUT_YOUR_TOKEN_HERE")
+print("TOKEN FOUND:", bool(os.getenv("DISCORD_TOKEN")))
 DATA_FILE = "bot_data.json"
 EMBED_COLOR = 0x5865F2
 
